@@ -47,3 +47,12 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output (Railway builds these fresh)
+artifacts/*/dist
+artifacts/ai-universe/dist

@@ -1,0 +1,10 @@
+[build]
+builder = "nixpacks"
+buildCommand = "pnpm install --frozen-lockfile && BASE_PATH=/ pnpm --filter @workspace/ai-universe run build && pnpm --filter @workspace/api-server run build"
+
+[deploy]
+startCommand = "NODE_ENV=production PORT=$PORT node --enable-source-maps artifacts/api-server/dist/index.mjs"
+healthcheckPath = "/api/ai-models"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
