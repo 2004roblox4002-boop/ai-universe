@@ -11,3 +11,4 @@ restartPolicyMaxRetries = 3
 
 [variables]
 NIXPACKS_INSTALL_CMD = "pnpm install --no-frozen-lockfile"
+NIXPACKS_NODE_VERSION = "22"
